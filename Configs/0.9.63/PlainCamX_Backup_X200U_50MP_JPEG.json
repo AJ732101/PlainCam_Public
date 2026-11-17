@@ -1,0 +1,186 @@
+{
+    "Capture Settings": {
+        "camera_ids": "4,3,5",
+        "current_camera_id": "4",
+        "image_format": "jpeg",
+        "image_quality": 100,
+        "frame_count": 13,
+        "mfnr_sharpness_threshold": 78,
+        "lut_folder_uri": "content:\/\/com.android.externalstorage.documents\/tree\/primary%3ADCIM%2FLUTs%2Fcolorslide",
+        "selected_lut": "none",
+        "preview_template": "3",
+        "capture_template": "3",
+        "sw_colorspace": "EXTENDED_SRGB",
+        "contrast_curve": "slog2",
+        "contrast_gamma": 22,
+        "heic_profile": "0x20",
+        "fast_capture_mode": true,
+        "enable_histogram_stretching": false,
+        "enable_20mp_upscale": false,
+        "enable_highlight_protection": false,
+        "enable_highlight_recovery": false,
+        "enable_image_description": true,
+        "gps_location": false
+    },
+    "White Balance": {
+        "wb_temperature": 1500
+    },
+    "Per Format": {
+        "jpeg": {
+            "session_type": "0",
+            "create_ultra_hdr": true,
+            "p010_raw_burst_mode": "exposure_bracketing",
+            "swap_red_blue": true
+        },
+        "heic": {
+            "session_type": "0",
+            "create_ultra_hdr": false
+        },
+        "yuv_mfnr": {
+            "session_type": "0",
+            "create_ultra_hdr": false
+        },
+        "private_mfnr": {
+            "session_type": "0",
+            "create_ultra_hdr": true,
+            "p010_raw_burst_mode": "no_bracketing",
+            "swap_red_blue": false
+        },
+        "yuv_420_888": {
+            "session_type": "0",
+            "create_ultra_hdr": false,
+            "p010_raw_burst_mode": "exposure_bracketing",
+            "swap_red_blue": true
+        },
+        "yuv_420_888_raw": {
+            "session_type": "0"
+        },
+        "ycbcr_p010_raw_burst": {
+            "session_type": "0",
+            "create_ultra_hdr": false,
+            "p010_raw_burst_mode": "hevc_mp4"
+        },
+        "yuv_420_888_raw_burst": {
+            "session_type": "0",
+            "p010_raw_burst_mode": "hevc_mp4"
+        },
+        "ycbcr_p010": {
+            "session_type": "0",
+            "create_ultra_hdr": true,
+            "p010_raw_burst_mode": "no_bracketing",
+            "swap_red_blue": true
+        },
+        "ycbcr_p010_raw": {
+            "session_type": "0",
+            "create_ultra_hdr": false
+        },
+        "jpeg_r": {
+            "session_type": "0"
+        },
+        "raw_sensor": {
+            "session_type": "0",
+            "create_ultra_hdr": false,
+            "p010_raw_burst_mode": "exposure_bracketing",
+            "swap_red_blue": true
+        },
+        "private": {
+            "session_type": "0",
+            "create_ultra_hdr": true,
+            "p010_raw_burst_mode": "no_bracketing",
+            "swap_red_blue": false
+        },
+        "video": {
+            "session_type": "0",
+            "create_ultra_hdr": false,
+            "p010_raw_burst_mode": "exposure_bracketing",
+            "swap_red_blue": true
+        }
+    },
+    "Per Lens": {
+        "4": {
+            "custom_resolution": "8192x6144",
+            "noise_reduction_mode": "0",
+            "vignette_correction_mode": "2",
+            "hotpixel_correction_mode": "2",
+            "distortion_correction_mode": "2",
+            "aberration_correction_mode": "2",
+            "edge_mode": "0",
+            "enable_ois": true,
+            "custom_white_level": "-1",
+            "custom_black_level": "-1",
+            "sensor_mode": "2"
+        },
+        "3": {
+            "custom_resolution": "8192x6144",
+            "noise_reduction_mode": "0",
+            "vignette_correction_mode": "2",
+            "hotpixel_correction_mode": "2",
+            "distortion_correction_mode": "2",
+            "aberration_correction_mode": "2",
+            "edge_mode": "0",
+            "enable_ois": true,
+            "custom_white_level": "-1",
+            "custom_black_level": "-1",
+            "sensor_mode": "0"
+        },
+        "5": {
+            "custom_resolution": "8160x6144",
+            "noise_reduction_mode": "0",
+            "vignette_correction_mode": "2",
+            "hotpixel_correction_mode": "2",
+            "distortion_correction_mode": "2",
+            "aberration_correction_mode": "2",
+            "edge_mode": "0",
+            "enable_ois": true,
+            "custom_white_level": "-1",
+            "custom_black_level": "-1",
+            "sensor_mode": "2"
+        }
+    },
+    "Video Settings": {
+        "video_resolution": "3840_2160",
+        "video_bitrate": 80,
+        "video_keyframe_distance": 5,
+        "video_framerate": "30",
+        "video_enable_ae_lock": false,
+        "video_enable_awb_lock": false,
+        "video_enable_full_range": true,
+        "video_bt2020": false,
+        "video_transfer_characteristic": "Linear",
+        "video_record_audio": false
+    },
+    "Audio Settings": {
+        "audio_source": "5",
+        "audio_channels": "2",
+        "audio_sps": "48000",
+        "audio_bitrate": 320
+    },
+    "Vendor Keys": {
+        "vendor_keys_early_loading": true,
+        "enable_vendor_keys": true,
+        "vendor_keys_json": "[{\"name\":\"vivo.control.zeiss_ps\",\"type\":\"Int32[]\",\"value\":\"3\",\"enabled\":true},{\"name\":\"vivo.control.enableln2\",\"type\":\"Int32[]\",\"value\":\"1\",\"enabled\":true},{\"name\":\"com.qti.stats_control.DCGMode\",\"type\":\"Int32[]\",\"value\":\"2\",\"enabled\":false},{\"name\":\"vivo.control.forceSensorMode\",\"type\":\"Int32[]\",\"value\":\"2\",\"enabled\":false},{\"name\":\"org.codeaurora.qcamera3.sessionParameters.EnableHDRDCGMode\",\"type\":\"Int32[]\",\"value\":\"1\",\"enabled\":false},{\"name\":\"vivo.control.EnableDCGHDR\",\"type\":\"Int32[]\",\"value\":\"1\",\"enabled\":false},{\"name\":\"vivo.control.advance_fullsize\",\"type\":\"Int32[]\",\"value\":\"1\",\"enabled\":true},{\"name\":\"vivo.control.engineer\",\"type\":\"Int32[]\",\"value\":\"1\",\"enabled\":true},{\"name\":\"vivo.control.EngineerRemosaicMode\",\"type\":\"Int32[]\",\"value\":\"1\",\"enabled\":true},{\"name\":\"org.codeaurora.qcamera3.sessionParameters.EnableXCFAOptimization\",\"type\":\"Byte[]\",\"value\":\"1\",\"enabled\":true},{\"name\":\"org.codeaurora.qcamera3.sessionParameters.EISMode\",\"type\":\"Int32[]\",\"value\":\"2\",\"enabled\":false},{\"name\":\"vivo.control.eis.config.enable\",\"type\":\"Int32[]\",\"value\":\"1\",\"enabled\":false},{\"name\":\"vivo.control.eis.enhance\",\"type\":\"Int32[]\",\"value\":\"1\",\"enabled\":false},{\"name\":\"org.codeaurora.qcamera3.sessionParameters.enableMFNR\",\"type\":\"Int32[]\",\"value\":\"1\",\"enabled\":false},{\"name\":\"vivo.parameter.enableHwMFNR\",\"type\":\"Byte\",\"value\":\"1\",\"enabled\":true},{\"name\":\"vivo.control.3dhdr_enable\",\"type\":\"Int32[]\",\"value\":\"1\",\"enabled\":true},{\"name\":\"vivo.control.videoNight\",\"type\":\"Int32[]\",\"value\":\"1\",\"enabled\":true},{\"name\":\"vivo.control.lotAlgo.enable\",\"type\":\"Int32[]\",\"value\":\"1\",\"enabled\":true},{\"name\":\"vivo.control.twoPassNRSupport\",\"type\":\"Int32[]\",\"value\":\"1\",\"enabled\":true},{\"name\":\"vivo.control.aigcOn\",\"type\":\"Byte[]\",\"value\":\"1\",\"enabled\":true},{\"name\":\"org.codeaurora.qcamera3.adrc.disable\",\"type\":\"Byte\",\"value\":\"1\",\"enabled\":false},{\"name\":\"vcf.parameter.vcfBypassFlag\",\"type\":\"Int32[]\",\"value\":\"1\",\"enabled\":false}]"
+    },
+    "Ideal RAW Settings": {
+        "ideal_raw_as_shot_neutral": "1.0 1.0 1.0",
+        "ideal_raw_white_level": "65535",
+        "ideal_raw_black_level": "0",
+        "ideal_raw_cb_info": "0 0 0 0 0 0 0 0",
+        "ideal_raw_size_info": "0 0 0 0 0 0 0 0"
+    },
+    "UI Settings": {
+        "use_pro_button_style": true,
+        "show_horizon": true,
+        "show_histogram": false,
+        "histogram_clipping_warning": true,
+        "show_osd": true,
+        "show_grid": true,
+        "shutter_release_sound": false,
+        "show_35mm_focal_length": true,
+        "shutter_release_vibration": false,
+        "show_indicators": true,
+        "show_flash_control": true,
+        "show_noise_edge_control": true,
+        "enable_auto_collapse": true,
+        "auto_collapse_seconds": 6
+    }
+}
